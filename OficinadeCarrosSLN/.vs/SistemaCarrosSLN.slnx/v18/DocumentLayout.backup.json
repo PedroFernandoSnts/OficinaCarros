@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\viana\\source\\repos\\SistemaCarros\\SistemaCarrosSLN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAFADCC-92BF-4FD7-9269-065FDBFF8835}|SistemaCarros\\SistemaCarros.csproj|c:\\users\\viana\\source\\repos\\sistemacarros\\sistemacarrossln\\sistemacarros\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DAAFADCC-92BF-4FD7-9269-065FDBFF8835}|SistemaCarros\\SistemaCarros.csproj|solutionrelative:sistemacarros\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAFADCC-92BF-4FD7-9269-065FDBFF8835}|SistemaCarros\\SistemaCarros.csproj|c:\\users\\viana\\source\\repos\\sistemacarros\\sistemacarrossln\\sistemacarros\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DAAFADCC-92BF-4FD7-9269-065FDBFF8835}|SistemaCarros\\SistemaCarros.csproj|solutionrelative:sistemacarros\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\viana\\source\\repos\\SistemaCarros\\SistemaCarrosSLN\\SistemaCarros\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SistemaCarros\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\viana\\source\\repos\\SistemaCarros\\SistemaCarrosSLN\\SistemaCarros\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SistemaCarros\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-07T02:23:13.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\viana\\source\\repos\\SistemaCarros\\SistemaCarrosSLN\\SistemaCarros\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaCarros\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\viana\\source\\repos\\SistemaCarros\\SistemaCarrosSLN\\SistemaCarros\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SistemaCarros\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-07T02:22:44.426Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
